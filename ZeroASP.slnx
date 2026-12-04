@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="src/ZeroASPClassLibrary/ZeroASPClassLibrary.csproj" Id="5b79c3e3-f1d7-4486-8a94-74feae40ca45" />
+  <Project Path="src/ZeroASPConsole/ZeroASPConsole.csproj" Id="cb48fe2c-ef89-4da4-b510-c0473df670ee" />
+</Solution>
