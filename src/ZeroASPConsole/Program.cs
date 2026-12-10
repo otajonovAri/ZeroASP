@@ -6,11 +6,18 @@ public class Program
 {
     static void Main(string[] args)
     {
-        var userAge = (long)21;
-        var userName = "John Doe";
-        var userInformation = new UserInformation(userAge, userName);
+        int x = int.MinValue + 1;
 
+        Console.WriteLine(int.MaxValue);
+        Console.WriteLine(int.MinValue);
+        Console.WriteLine(x);
 
-        Console.WriteLine($"{userInformation.UserId} - {userInformation.UserName}");
+    }
+
+    public static string ageReturn(int level)
+    {
+        if (level == 1) return "yest it's upper level person";
+
+        return "it's not ";
     }
 }
